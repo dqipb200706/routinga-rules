@@ -2,45 +2,45 @@
   "sources": {
     "direct": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "a59ff9ad0440ba7450e25aec9c1e074f6a242171",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/a59ff9ad0440ba7450e25aec9c1e074f6a242171/direct.txt",
-      "sha256": "6fb9704786f27a5f96d045e130cf6dc6bf0997ba2ce343966d4794959116a719",
-      "count": 110250
+      "commit": "0d7bed3219859cb0ee73f802b215f9cc791a546d",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/0d7bed3219859cb0ee73f802b215f9cc791a546d/direct.txt",
+      "sha256": "3c66b8236582d20ca43a06aa96649b26971a381366b985b0c50b59f1debe94bb",
+      "count": 110256
     },
     "proxy": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "a59ff9ad0440ba7450e25aec9c1e074f6a242171",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/a59ff9ad0440ba7450e25aec9c1e074f6a242171/proxy.txt",
-      "sha256": "e049d609c46aee2025847c0bf31b73533bd1b9cf20b852b9f340216e301c3a71",
-      "count": 27294
+      "commit": "0d7bed3219859cb0ee73f802b215f9cc791a546d",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/0d7bed3219859cb0ee73f802b215f9cc791a546d/proxy.txt",
+      "sha256": "1e4acc75a90b8e916959e724d18b59ae1cce0d6c682781d8fe9cebb72d6bf502",
+      "count": 27291
     },
     "reject": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "a59ff9ad0440ba7450e25aec9c1e074f6a242171",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/a59ff9ad0440ba7450e25aec9c1e074f6a242171/reject.txt",
-      "sha256": "2d9172cb99d9f71ac6b6900b89692ff22a5bf368d5da6975be59740e390dfa25",
-      "count": 207910
+      "commit": "0d7bed3219859cb0ee73f802b215f9cc791a546d",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/0d7bed3219859cb0ee73f802b215f9cc791a546d/reject.txt",
+      "sha256": "246076164fbcb14f4b47f42fe43ad9171cebc41706a66f2ce9d664ceaabe71aa",
+      "count": 208263
     },
     "private": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "a59ff9ad0440ba7450e25aec9c1e074f6a242171",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/a59ff9ad0440ba7450e25aec9c1e074f6a242171/private.txt",
+      "commit": "0d7bed3219859cb0ee73f802b215f9cc791a546d",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/0d7bed3219859cb0ee73f802b215f9cc791a546d/private.txt",
       "sha256": "44e02418cff1f9a68449877bfc450334311c55580a06971c256894307d400e84",
       "count": 132
     },
     "ipv4": {
       "repo": "PaPerseller/chn-iplist",
-      "commit": "f0db9075127849d95b70f71eec0419ba9b7410f9",
-      "url": "https://raw.githubusercontent.com/PaPerseller/chn-iplist/f0db9075127849d95b70f71eec0419ba9b7410f9/chnroute-ipv4.txt",
-      "sha256": "2d6a42ed9949395dc8ab886243b560de26f7891a1b04f6999f4e759a51ba5aa0",
-      "count": 6301
+      "commit": "24228d190f1630b7a0832ae7e639954e0d5b0e20",
+      "url": "https://raw.githubusercontent.com/PaPerseller/chn-iplist/24228d190f1630b7a0832ae7e639954e0d5b0e20/chnroute-ipv4.txt",
+      "sha256": "c1770c8b66c2465891a6089064a01191821008cc5127d2663f1a038a177a7f64",
+      "count": 6286
     },
     "ipv6": {
       "repo": "PaPerseller/chn-iplist",
-      "commit": "f0db9075127849d95b70f71eec0419ba9b7410f9",
-      "url": "https://raw.githubusercontent.com/PaPerseller/chn-iplist/f0db9075127849d95b70f71eec0419ba9b7410f9/chnroute-ipv6.txt",
-      "sha256": "8dbfcab1b5b152934f3d36de1aa2d77c8e9701cac6c73350679d1163ab201282",
-      "count": 2020
+      "commit": "24228d190f1630b7a0832ae7e639954e0d5b0e20",
+      "url": "https://raw.githubusercontent.com/PaPerseller/chn-iplist/24228d190f1630b7a0832ae7e639954e0d5b0e20/chnroute-ipv6.txt",
+      "sha256": "13196dd2e88702f9f99ff36b1980665f700cc0deeb8252d1f6efddea9bc059f0",
+      "count": 2018
     }
   },
   "duplicate_patterns": {
@@ -54,9 +54,9 @@
     "reject": 0
   },
   "outputs_sha256": {
-    "routingA-blacklist.txt": "1cfd2cfa124ca89284a1ba5966625919471a2baee67c39f9dd06631e19656061",
-    "routingA-whitelist.txt": "5e3a2fb1c71a8cb98d9c702cb533745fbeab22333ac63fd0a4032dfc82a43f37",
-    "routingA.txt": "1cfd2cfa124ca89284a1ba5966625919471a2baee67c39f9dd06631e19656061"
+    "routingA-blacklist.txt": "86a31500bdb89fcd0ebe1f27660195030163c179dd0756bc788db370097c54d8",
+    "routingA-whitelist.txt": "7cbda7dfae350ee78b89904c4fdfbce000e23caa4d424de343a92c463c5e7784",
+    "routingA.txt": "86a31500bdb89fcd0ebe1f27660195030163c179dd0756bc788db370097c54d8"
   },
-  "output_sha256": "1cfd2cfa124ca89284a1ba5966625919471a2baee67c39f9dd06631e19656061"
+  "output_sha256": "86a31500bdb89fcd0ebe1f27660195030163c179dd0756bc788db370097c54d8"
 }
