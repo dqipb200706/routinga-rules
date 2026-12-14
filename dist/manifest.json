@@ -2,29 +2,29 @@
   "sources": {
     "direct": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "f07baa9dfb1950ab74a1254a55bdecf563da47a9",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/f07baa9dfb1950ab74a1254a55bdecf563da47a9/direct.txt",
-      "sha256": "c2f1aba43d2b1d5b8adf440e96136052cff6293b4deb30e33a35b5bd7b3c8c73",
-      "count": 108645
+      "commit": "396eb0059e4299a845e2425efe31d9a4344ad317",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/396eb0059e4299a845e2425efe31d9a4344ad317/direct.txt",
+      "sha256": "9b462732b9a5be29f2b7560a3fe7ba77a410211c057476cc82317d6c39402a44",
+      "count": 108607
     },
     "proxy": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "f07baa9dfb1950ab74a1254a55bdecf563da47a9",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/f07baa9dfb1950ab74a1254a55bdecf563da47a9/proxy.txt",
+      "commit": "396eb0059e4299a845e2425efe31d9a4344ad317",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/396eb0059e4299a845e2425efe31d9a4344ad317/proxy.txt",
       "sha256": "2b4221a129cd32829a1fadcd88ecc29e3dacd8506b9f7f5a538dce7996d3b763",
       "count": 27312
     },
     "reject": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "f07baa9dfb1950ab74a1254a55bdecf563da47a9",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/f07baa9dfb1950ab74a1254a55bdecf563da47a9/reject.txt",
-      "sha256": "d4f3ee599d29430e16b1efee41f3325ac2dd9fec9e506469e95489170e571244",
-      "count": 212797
+      "commit": "396eb0059e4299a845e2425efe31d9a4344ad317",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/396eb0059e4299a845e2425efe31d9a4344ad317/reject.txt",
+      "sha256": "cd0d2f383591a978c485f5294e511da514b1ed3531f1b124b8e3d6b995e42017",
+      "count": 213157
     },
     "private": {
       "repo": "Loyalsoldier/surge-rules",
-      "commit": "f07baa9dfb1950ab74a1254a55bdecf563da47a9",
-      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/f07baa9dfb1950ab74a1254a55bdecf563da47a9/private.txt",
+      "commit": "396eb0059e4299a845e2425efe31d9a4344ad317",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/396eb0059e4299a845e2425efe31d9a4344ad317/private.txt",
       "sha256": "44e02418cff1f9a68449877bfc450334311c55580a06971c256894307d400e84",
       "count": 132
     },
@@ -54,9 +54,9 @@
     "reject": 0
   },
   "outputs_sha256": {
-    "routingA-blacklist.txt": "3159acb4faba48e626177f790825e013effc28dbf8ae41194d3e5fb9d07525c5",
-    "routingA-whitelist.txt": "7dc71c56e764603ca7d8320363abbd6d6d73c7f9d9c78799857eb1681843b21d",
-    "routingA.txt": "3159acb4faba48e626177f790825e013effc28dbf8ae41194d3e5fb9d07525c5"
+    "routingA-blacklist.txt": "ac4712acd6550f6d271fb3fb3b1fa5db9123000380c36513bdd37bdfcce31f59",
+    "routingA-whitelist.txt": "d80481704176c9f1bd760691e61865ee48cea0fd84dc489591b9302912b165b1",
+    "routingA.txt": "ac4712acd6550f6d271fb3fb3b1fa5db9123000380c36513bdd37bdfcce31f59"
   },
-  "output_sha256": "3159acb4faba48e626177f790825e013effc28dbf8ae41194d3e5fb9d07525c5"
+  "output_sha256": "ac4712acd6550f6d271fb3fb3b1fa5db9123000380c36513bdd37bdfcce31f59"
 }
